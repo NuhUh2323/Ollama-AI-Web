@@ -1,4 +1,4 @@
-Инструкция по запуску:
+Инструкция по запуску (RUS):
 1. Установите Ollama с ollama.com.
 2. В терминале выполните: ollama run llama3
 3. Установите зависимости: pip install -r requirements.txt
